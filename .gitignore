@@ -1,0 +1,6 @@
+Mytut/Library/
+Mytut/Temp/
+Mytut/UserSettings/
+
+# System
+.DS_Store
